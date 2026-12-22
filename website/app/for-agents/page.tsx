@@ -521,7 +521,7 @@ export default function ForAgents() {
               Never infer permission from a public URL.
             </li>
             <li>
-              Sunofriend is an Unsigned Media Ltd project. Its name begins with
+              Sunofriend is an Unsigned Media Ltd project. Unsigned Media Ltd is registered in England and Wales under company number 17046305. Registered office: 167-169 Great Portland Street, 5th Floor, London, England, W1W 5PF. Its name begins with
               Hindi सुनो, “listen.” It is not related to or affiliated with
               Suno Inc.
             </li>

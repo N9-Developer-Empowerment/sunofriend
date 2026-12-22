@@ -576,7 +576,7 @@ export default function Home() {
         </div>
         <p className="footer-note">
           <span>
-            © 2026 <strong>Unsigned Media Ltd</strong> · Company No. 17046305
+            © 2026 <strong>Unsigned Media Ltd</strong> · Company No. 17046305 · Registered in England and Wales · Registered office: 167-169 Great Portland Street, 5th Floor, London, England, W1W 5PF
           </span>
           <span>
             Sunofriend takes its name from Hindi <strong>सुनो</strong>, “listen.”

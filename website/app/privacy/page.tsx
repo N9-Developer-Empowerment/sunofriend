@@ -41,7 +41,7 @@ export default function Privacy() {
           <p className="lede">
             Unsigned Media Ltd, company number 17046305, is responsible for
             personal information sent through Sunofriend&apos;s contact and
-            support routes. Contact us at{" "}
+            support routes. Registered in England and Wales. Registered office: 167-169 Great Portland Street, 5th Floor, London, England, W1W 5PF. Contact us at{" "}
             <a href={links.email}>hello@sunofriend.com</a>.
           </p>
         </header>
