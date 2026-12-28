@@ -14,6 +14,7 @@ export const metadata: Metadata = {
 export default function Privacy() {
   return (
     <main>
+      <script defer src="/public-measure.js"></script>
       <div className="noise" aria-hidden="true" />
       <header className="site-header">
         <Link className="wordmark" href="/" aria-label="Sunofriend home">
@@ -45,6 +46,11 @@ export default function Privacy() {
             <a href={links.email}>hello@sunofriend.com</a>.
           </p>
         </header>
+
+        <section id="analytics">
+          <h2>Optional analytics</h2>
+          <div className="agent-card"><p>With your permission, we use Google Analytics to understand visits and improve this public website. Analytics uses first-party cookies lasting up to 180 days after you opt in. We do not use analytics for advertising. You can change your choice at any time using Analytics choices.</p></div>
+        </section>
 
         <section id="information">
           <h2>Information we receive</h2>
@@ -140,6 +146,7 @@ export default function Privacy() {
           </div>
         </section>
       </article>
+      <footer><button type="button" data-site-privacy>Analytics choices</button></footer>
     </main>
   );
 }

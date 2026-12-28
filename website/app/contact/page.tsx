@@ -28,6 +28,7 @@ const ExternalLink = ({
 export default function Contact() {
   return (
     <main>
+      <script defer src="/public-measure.js"></script>
       <div className="noise" aria-hidden="true" />
       <header className="site-header">
         <Link className="wordmark" href="/" aria-label="Sunofriend home">
@@ -128,6 +129,7 @@ export default function Contact() {
           </div>
         </section>
       </article>
+      <footer><button type="button" data-site-privacy>Analytics choices</button></footer>
     </main>
   );
 }
