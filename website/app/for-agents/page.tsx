@@ -38,6 +38,7 @@ const agentJsonLd = {
 export default function ForAgents() {
   return (
     <main>
+      <script defer src="/public-measure.js"></script>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(agentJsonLd) }}
@@ -536,6 +537,7 @@ export default function ForAgents() {
           ← Back to the musician page
         </Link>
       </article>
+      <footer><button type="button" data-site-privacy>Analytics choices</button></footer>
     </main>
   );
 }

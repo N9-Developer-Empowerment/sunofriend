@@ -52,6 +52,7 @@ const softwareJsonLd = {
 export default function Home() {
   return (
     <main id="top">
+      <script defer src="/public-measure.js"></script>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareJsonLd) }}
@@ -304,7 +305,7 @@ export default function Home() {
               explore the included worked MIDI pack.
             </p>
             <div className="journey-links">
-              <Link className="text-link" href="/demo">
+              <Link className="text-link" href="/demo" data-site-event="open_demo">
                 Get the guided demo instructions →
               </Link>
               <ExternalLink className="text-link text-link-muted" href={links.outOfPlace}>
@@ -371,7 +372,7 @@ export default function Home() {
                 <span className="play-mark" aria-hidden="true">▶</span>
                 Listen on SoundCloud
               </ExternalLink>
-              <Link className="button button-ghost" href="/demo">
+              <Link className="button button-ghost" href="/demo" data-site-event="open_demo">
                 Get the 3-step demo instructions →
               </Link>
             </div>
@@ -570,7 +571,7 @@ export default function Home() {
           <Link href="/research/vocal-comping/">Vocal comping research</Link>
           <Link href="/research/remixing/">Remix research</Link>
           <a href="/llms.txt">llms.txt</a>
-          <ExternalLink href={links.repo}>GitHub ↗</ExternalLink>
+          <a href={links.repo} target="_blank" rel="noreferrer" data-site-event="view_source">GitHub ↗</a>
           <ExternalLink href={links.license}>Apache 2.0 ↗</ExternalLink>
           <a href={links.email}>hello@sunofriend.com</a>
         </div>
@@ -587,6 +588,7 @@ export default function Home() {
             independent third-party products or examples only.
           </span>
         </p>
+        <button type="button" data-site-privacy>Analytics choices</button>
       </footer>
     </main>
   );

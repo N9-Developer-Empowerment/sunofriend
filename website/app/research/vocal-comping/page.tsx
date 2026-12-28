@@ -71,6 +71,7 @@ const workflow = [
 export default function VocalCompingResearch() {
   return (
     <main>
+      <script defer src="/public-measure.js"></script>
       <div className="noise" aria-hidden="true" />
       <header className="site-header">
         <Link className="wordmark" href="/" aria-label="Sunofriend home">
@@ -280,6 +281,7 @@ export default function VocalCompingResearch() {
           ← Back to Sunofriend
         </Link>
       </article>
+      <footer><button type="button" data-site-privacy>Analytics choices</button></footer>
     </main>
   );
 }
